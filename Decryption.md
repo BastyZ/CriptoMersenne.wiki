@@ -9,4 +9,4 @@ Given the bit _b e {0,1}_
 
 # Message Block 
 Given a message block _m e {0,1}^λ_
-- Compute _𝓓((F∙C₁)⊕C₂)_
+- Compute _𝓓 ((F∙C₁)⊕C₂)_
