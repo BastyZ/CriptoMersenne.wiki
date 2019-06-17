@@ -1,8 +1,12 @@
 # Bit-by-bit (Page 7)
 
-Given a bit _b e {0,1}_ and the security parameter _lambda (l)_
-- Choose a prime _p = 2^n - 1_ and an integer _h_ such than _(n h) >= 2^l_ and _4 h^2 < n <= 16 h^2_
+Given a bit _b e {0,1}_ and the security parameter _λ_
+- Choose a prime _p = 2ⁿ - 1_ and an integer _h_ such than _(n h) >= 2^λ_ and _4h² < n <= 16h²_
 - Choose F,G independent n-bit strings chosen uniformly random from n-bit strings of Hamming weight _h_
 - Set _pk:= H = seq( int(F) / int(G) )_ and _sk:= G_
 
-# 
+# Message block (Page 8)
+Given a message block _m e {0,1}^λ_ and the security parameter _λ_
+- Choose a Mersenne prime _p = 2ⁿ - 1_ such that _h=λ_ and _16h² >= n > 10h²
+- Let F,G independent n-bit strings chosen uniformly at random from all n-bit string of Hamming weigth _h_ . And let R be a uniformly random n-bit string
+- Set _pk := (R,F ∙ R + G) := (R,T)_ and _sk := F_
