@@ -1,7 +1,7 @@
 # Bit-by-bit (Page 7)
 
 Given a bit _b e {0,1}_ and the security parameter _λ_
-- Choose a prime _p = 2ⁿ - 1_ and an integer _h_ such than _(n h) >= 2^λ_ and _4h² < n <= 16h²_
+- Choose a prime _p = 2ⁿ - 1_ and an integer _h_ such than _(n over h) >= 2^λ_ and _4h² < n <= 16h²_
 - Choose F,G independent n-bit strings chosen uniformly random from n-bit strings of Hamming weight _h_
 - Set _pk:= H = seq( int(F) / int(G) )_ and _sk:= G_
 
