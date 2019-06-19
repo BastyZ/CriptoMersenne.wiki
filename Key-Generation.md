@@ -13,5 +13,7 @@ Given a message block _m e {0,1}^λ_ and the security parameter _λ_
 
 *seq(x) is the binary representation of x as a n-bit long binary number*, formally 
 ```
-Let seq : Zp →{0,1}n be the map which to x ∈Zp associates the binary string seq(x) representing the representative of x in the interval [0,p−1].
+Let seq : Zp →{0,1}^n be the map which to x ∈ Zp 
+associates the binary string seq(x) representing 
+the representative of x in the interval [0,p−1].
 ```
