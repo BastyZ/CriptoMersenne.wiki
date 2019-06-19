@@ -1,5 +1,7 @@
 n-bit string are easy to manage when we are working on theory, but in practice such thing must be represented correctly in order to be operates, here we'll show how we manage to use this strings everywhere, changing it's type then needed.
 
+! remember that on this paper for a n-bit string `y · y0 = seq(int(y)·int(y0))` and `y+y0 = seq(int(y)+int(y0))`
+
 # Classes
 We _are planning_ to use BigInteger and BitSet as valid representations of our strings, we note that this classes *do not save information from the string size on bits*, so we must remember that in another way.
 
