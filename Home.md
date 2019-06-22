@@ -17,3 +17,5 @@ for decoding:
   - choose the more frequent bit on the block, and add that bit to the final string
 - delete padding
 
+for this encoding and decoding algorithms λ must be odd
+
