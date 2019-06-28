@@ -1,3 +1,4 @@
+# Key Encapsulation and decapsulation
 Let Enc, Dec be the encryption and decryption algorithms as defined in [Encryption section](https://github.com/BastyZ/CriptoMersenne/wiki/Encryption) and [Decryption section](https://github.com/BastyZ/CriptoMersenne/wiki/Decryption). In addition to this, our transformation uses three random oracles H₁, H₂ and H₃ that all take as input a λ-bit string and output a uniformly random string of Hamming weight _h_ on _n_ bits. It is quite easy to construct instantiation for H₁, H₂ and H₃ using an expandable hash function.
 
 # Encapsulation
