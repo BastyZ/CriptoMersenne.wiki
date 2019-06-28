@@ -1,6 +1,6 @@
 Welcome to the CriptoMersenne wiki! Here you can find data about this project, like the algorithms as written in the paper, the details in our implementation and how to run the code.
 
-On your right you can find links to the wiki pages about the things we implemented in the project, and specific cases for both bit-to-bit encryption and block encryption.
+On your right you can find links to the wiki pages about the things we implemented in the project, and specific cases for both bit-to-bit and block encryption.
 
 This are the most important sections:
 - [Key Generation](https://github.com/BastyZ/CriptoMersenne/wiki/Key-Generation)
