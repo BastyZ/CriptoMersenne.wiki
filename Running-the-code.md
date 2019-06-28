@@ -3,6 +3,7 @@ In this repository are three files with examples for the cryptosystem:
 - `Scheme.kt` is where both schemes are called (single and multi-bit), logging only results
 - `TestBit.kt` log all steps of the algorithm for the single bit scheme
 - `TestBlock.kt` log all steps of the algorithm for multi bit scheme
+- `TestString.kt` yo can encrypt any text messages using this schema, yet to give the characters from the binary
 
 # Structure for the schemas
 Here we'll show how to run a string encryption and decryption for both methods
