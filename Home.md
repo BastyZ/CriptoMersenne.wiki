@@ -1,6 +1,15 @@
-Welcome to the CriptoMersenne wiki! Here you can find data about this project, the algorithms as written in the paper and the details in our implementation.
+Welcome to the CriptoMersenne wiki! Here you can find data about this project, like the algorithms as written in the paper, the details in our implementation and how to run the code.
 
-On your right you can find wiki pages about the things we implemented in the project, and specific cases for both bit-to-bit encryption and block encryption.
+On your right you can find links to the wiki pages about the things we implemented in the project, and specific cases for both bit-to-bit encryption and block encryption.
+
+This are the most important sections:
+- [Key Generation](https://github.com/BastyZ/CriptoMersenne/wiki/Key-Generation)
+- [Encryption](https://github.com/BastyZ/CriptoMersenne/wiki/Encryption)
+- [Decryption](https://github.com/BastyZ/CriptoMersenne/wiki/Decryption)
+- [How to use our implementation](https://github.com/BastyZ/CriptoMersenne/wiki/Running-the-code)
+
+Every section was created using [this paper](https://eprint.iacr.org/2017/481.pdf) as guide, keeping the algorithms as they were, we added a section on Key Encapsulation and Decapsulation as further work in case ourselves or someone more want to continue the work on this project beyond the course.
+
 
 ## Important considerations over λ
 
