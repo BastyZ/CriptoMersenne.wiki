@@ -1,0 +1,32 @@
+Here we'll show how to run a string encryption and decryption for both methods
+
+## Bit-to-bit
+```kotlin
+    val lambda = 100
+
+    var (n, h) = mersennePrimeBit(lambda) // choose n and h for a given lambda
+
+    val bit = true // bit to encrypt
+
+    val (bitPK,bitSK) = keyGenBit(n, h)  // get a public and secret key pair 
+
+    val bitEncrypt = encBit(bitPK, bit, n, h) // encrypt our bit
+
+    val bitDecrypt = decBit(bitEncypt, bitSK, n, h) // decrypt
+
+```
+## Block
+
+```kotlin
+    val message: String = stringGen(lambda, lambda / 2)!! // create the message randomly
+
+    val n = mersennePrimeBlock(lambda) // choose n
+
+    val h = lambda
+
+    val (pk,sk) = keyGenBlock(n, lambda) // get public and secret keys
+
+    val encyptBlock = encBlock(pk, message, n, lambda) // encrypt the message
+
+    val decyptBlock = decBlock(encyptBlock, sk, n, lambda) // get the original message
+```
