@@ -18,6 +18,8 @@ Here we'll show how to run a string encryption and decryption for both methods
 ## Block
 
 ```kotlin
+    val lambda = 100
+
     val message: String = stringGen(lambda, lambda / 2)!! // create the message randomly
 
     val n = mersennePrimeBlock(lambda) // choose n
